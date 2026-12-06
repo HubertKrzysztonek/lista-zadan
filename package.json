@@ -1,0 +1,12 @@
+{
+  "name": "lista-zadan",
+  "version": "1.0.0",
+  "description": "Prosta aplikacja do zarządzania listą zadań - projekt laboratorium GitHub",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test",
+    "lint": "node --check backend/tasks.js && node --check backend/server.js && node --check public/app.js"
+  },
+  "license": "MIT"
+}
