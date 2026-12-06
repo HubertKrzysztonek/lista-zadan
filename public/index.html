@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista zadań</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Lista zadań</h1>
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Co jest do zrobienia?" maxlength="100" required>
+      <button type="submit">Dodaj</button>
+    </form>
+    <p id="error" class="error"></p>
+    <ul id="task-list"></ul>
+    <footer id="stats">Brak zadań</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
